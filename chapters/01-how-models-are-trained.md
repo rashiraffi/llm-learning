@@ -71,8 +71,3 @@ Weights are relative: only the ratios matter.
 - [ ] Explain the CPT → SFT stages and why the order and settings matter [w=4]
 - [ ] Explain export, quantization, signing and release gates [w=2]
 - [ ] Explain how a domain ontology (typed schema) complements a small model [w=2]
-
-## Open checks
-- Lesson 1 Q1: during training, what changes: the weights, the context window, or the prompt?
-- Lesson 1 Q2: yes/no: do pre-training and CPT use the same objective (predict the next token)?
-- Lesson 1 Q3: loss keeps falling on training data but rises on unseen data. What is probably happening?
